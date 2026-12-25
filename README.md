@@ -8,6 +8,8 @@
 
 <p align="center">A continuous meteor shower screensaver built for Fire TV, Android TV, and Google TV, verified on an Android TV emulator.</p>
 
+<p align="center"><strong><a href="https://github.com/jeremykenedy/fire-tv-toolkit#desktop-app">Install with Fire TV Toolkit</a></strong><br>Download Toolkit for macOS, Windows or Linux, connect your TV and open <a href="https://github.com/jeremykenedy/fire-tv-toolkit/blob/main/docs/DESKTOP.md#install-all-screensavers">Screensavers</a>.</p>
+
 <p align="center">
     <a href="https://github.com/jeremykenedy/perseid-passage/releases"><img src="https://img.shields.io/github/v/release/jeremykenedy/perseid-passage?label=latest%20release" alt="Latest release"></a>
     <a href="https://github.com/jeremykenedy/perseid-passage/releases"><img src="https://img.shields.io/github/downloads/jeremykenedy/perseid-passage/total" alt="GitHub release downloads"></a>
